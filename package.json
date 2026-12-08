@@ -2,14 +2,37 @@
     "name": "@darco2903/expiry-cache",
     "version": "3.0.1",
     "author": "Darco2903",
-    "description": "",
-    "keywords": [],
-    "license": "ISC",
+    "description": "In-memory value cache with expiry, sync and async refresh, neverthrow Result support and events.",
+    "keywords": [
+        "cache",
+        "expiry",
+        "ttl",
+        "neverthrow",
+        "typescript"
+    ],
+    "license": "MIT",
     "main": "dist/index.js",
     "types": "dist/index.d.ts",
     "type": "module",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js"
+        }
+    },
+    "files": [
+        "dist"
+    ],
+    "engines": {
+        "node": ">=22"
+    },
     "packageManager": "pnpm@10.32.1",
+    "homepage": "https://github.com/Darco2903/expiry-cache#readme",
+    "bugs": {
+        "url": "https://github.com/Darco2903/expiry-cache/issues"
+    },
     "repository": {
+        "type": "git",
         "url": "https://github.com/Darco2903/expiry-cache.git"
     },
     "publishConfig": {
@@ -17,8 +40,9 @@
     },
     "scripts": {
         "build": "tsc",
+        "check": "tsc --noEmit && tsc -p tests",
+        "test": "vitest run",
         "prepack": "pnpm build",
-        "test": "vitest",
         "clean": "rimraf -g dist darco2903-expiry-cache-*.tgz"
     },
     "dependencies": {

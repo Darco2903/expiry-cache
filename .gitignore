@@ -1,8 +1,11 @@
+# dev
 node_modules/
 .vscode/
-dist/
-*_
 *_.*
+*_
+
+# build
+dist/
 
 # tarballs
 darco2903-expiry-cache-*.tgz
