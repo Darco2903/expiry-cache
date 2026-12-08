@@ -1,6 +1,6 @@
 {
     "name": "@darco2903/expiry-cache",
-    "version": "3.0.1",
+    "version": "4.0.0",
     "author": "Darco2903",
     "description": "In-memory value cache with expiry, sync and async refresh, neverthrow Result support and events.",
     "keywords": [
